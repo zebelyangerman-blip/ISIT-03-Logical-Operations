@@ -1,0 +1,30 @@
+Python: 3.12.14
+Команда: python -m unittest discover -s tests -v
+
+test_eof_is_handled_by_main (test_module_03.ComparisonTests.test_eof_is_handled_by_main) ... ok
+test_equal (test_module_03.ComparisonTests.test_equal) ... ok
+test_greater (test_module_03.ComparisonTests.test_greater) ... ok
+test_integer_input_after_invalid_values (test_module_03.ComparisonTests.test_integer_input_after_invalid_values) ... ok
+test_less (test_module_03.ComparisonTests.test_less) ... ok
+test_conjunction_false_has_no_output (test_module_03.LogicalTests.test_conjunction_false_has_no_output) ... ok
+test_conjunction_true (test_module_03.LogicalTests.test_conjunction_true) ... ok
+test_disjunction_false (test_module_03.LogicalTests.test_disjunction_false) ... ok
+test_disjunction_true_branches (test_module_03.LogicalTests.test_disjunction_true_branches) ... ok
+test_empty_list_branching (test_module_03.NamesTests.test_empty_list_branching) ... ok
+test_empty_list_for_loop (test_module_03.NamesTests.test_empty_list_for_loop) ... ok
+test_five_letters_boundaries (test_module_03.NamesTests.test_five_letters_boundaries) ... ok
+test_five_letters_from_source (test_module_03.NamesTests.test_five_letters_from_source) ... ok
+test_latin_a_is_distinct_from_cyrillic_and_uppercase (test_module_03.NamesTests.test_latin_a_is_distinct_from_cyrillic_and_uppercase) ... ok
+test_names_ending_in_a_source (test_module_03.NamesTests.test_names_ending_in_a_source) ... ok
+test_sorting_empty (test_module_03.NamesTests.test_sorting_empty) ... ok
+test_sorting_preserves_original (test_module_03.NamesTests.test_sorting_preserves_original) ... ok
+test_sorting_source (test_module_03.NamesTests.test_sorting_source) ... ok
+test_invalid_start_does_not_loop_forever (test_module_03.WhileTests.test_invalid_start_does_not_loop_forever) ... ok
+test_one_iteration (test_module_03.WhileTests.test_one_iteration) ... ok
+test_ten_iterations_and_final_zero (test_module_03.WhileTests.test_ten_iterations_and_final_zero) ... ok
+test_zero_has_no_iterations (test_module_03.WhileTests.test_zero_has_no_iterations) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.001s
+
+OK
